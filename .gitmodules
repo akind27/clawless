@@ -1,0 +1,27 @@
+[submodule "openclaw"]
+	path = openclaw
+	url = https://github.com/openclaw/openclaw
+[submodule "zeroclaw"]
+	path = zeroclaw
+	url = https://github.com/openagen/zeroclaw
+[submodule "nanoclaw"]
+	path = nanoclaw
+	url = https://github.com/gavrielc/nanoclaw
+[submodule "nanobot"]
+	path = nanobot
+	url = https://github.com/HKUDS/nanobot
+[submodule "picoclaw"]
+	path = picoclaw
+	url = https://github.com/sipeed/picoclaw
+[submodule "ironclaw"]
+	path = ironclaw
+	url = https://github.com/nearai/ironclaw
+[submodule "tinyclaw"]
+	path = tinyclaw
+	url = https://github.com/jlia0/tinyclaw
+[submodule "agent-zero"]
+	path = agent-zero
+	url = https://github.com/agent0ai/agent-zero
+[submodule "awesome-openclaw"]
+	path = awesome-openclaw
+	url = https://github.com/rohitg00/awesome-openclaw
