@@ -108,7 +108,65 @@
 <section id="introduction">
     <h2>Welcome, Shopper!</h2>
     <p>You're looking to build a custom AI framework for your business. Instead of building from scratch, you can "shop" for the best parts of these nine established projects. Think of each repo as a specialty aisle in our store.</p>
+    <p><strong>Key Principles:</strong> 100% Local Installation, Private Data Storage, and Cross-Platform Support (from vintage Intel Macs to the latest Windows 11 builds).</p>
 </section>
+
+<h2>🛠️ Local Installation Aisle (Cross-Platform)</h2>
+<div class="grid">
+    <div class="card">
+        <h3>Windows 10 / 11</h3>
+        <p><strong>Setup:</strong> Use <strong>WSL2 (Ubuntu)</strong> or native PowerShell.</p>
+        <ul>
+            <li>Install WSL2: <code>wsl --install</code></li>
+            <li>Docker Desktop for isolated "Skill Containers".</li>
+            <li><strong>Local Data:</strong> Stored in <code>%APPDATA%/openclaw</code></li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3>macOS (Intel & Silicon)</h3>
+        <p><strong>Setup:</strong> Fully native support for both architectures.</p>
+        <ul>
+            <li>Intel Macs: Use <code>nvm</code> for Node and <code>pyenv</code> for Python.</li>
+            <li>Apple Silicon: Take advantage of <strong>MLX</strong> for fast local AI.</li>
+            <li><strong>Local Data:</strong> Stored in <code>~/Library/Application Support/openclaw</code></li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3>Linux (All Distros)</h3>
+        <p><strong>Setup:</strong> The native home of the Claw ecosystem.</p>
+        <ul>
+            <li>Fastest performance for "Always-on" background agents.</li>
+            <li>Easy service management with <code>systemd</code>.</li>
+            <li><strong>Local Data:</strong> Stored in <code>~/.config/openclaw</code></li>
+        </ul>
+    </div>
+</div>
+
+<div class="shoppable-item">
+    <h4>🚀 One-Click Local Setup (How-To)</h4>
+    <p>To get started on <strong>any OS</strong> (Win10, Intel Mac, Linux), follow these steps to keep everything local and private:</p>
+    <ol>
+        <li><strong>Clone this Hub:</strong> <code>git clone --recursive <this-repo-url></code></li>
+        <li><strong>Install the Engine:</strong>
+            <ul>
+                <li>Windows: Run <code>setup-win.ps1</code></li>
+                <li>Mac/Linux: Run <code>sh setup-unix.sh</code></li>
+            </ul>
+        </li>
+        <li><strong>Connect Brain:</strong> Open the dashboard and paste your local Ollama URL or Cloud API Key.</li>
+        <li><strong>Add Skills:</strong> Everything is pre-loaded in the <code>/skills</code> folder!</li>
+    </ol>
+</div>
+
+<div class="shoppable-item">
+    <h4>🕰️ Vintage Hardware Corner (Older Machines)</h4>
+    <p>Running on an old Intel Mac or a 5-year-old Win10 laptop? You can still have a top-tier agent:</p>
+    <ul>
+        <li><strong>Choose Lightweight Engines:</strong> Use <strong>ZeroClaw (Rust)</strong> or <strong>PicoClaw (Go)</strong> to save RAM.</li>
+        <li><strong>Quantized Brains:</strong> Use "compressed" LLMs (GGUF format) via Ollama to run locally on just 8GB of RAM.</li>
+        <li><strong>Browser-Only Mode:</strong> Run the heavy AI on one machine and access the interface from your older device.</li>
+    </ul>
+</div>
 
 <h2>🛒 The Aisle Guide (Repository Overview)</h2>
 <div class="grid">
@@ -165,6 +223,37 @@
         <span class="tag">Resource List</span> <span class="tag">Community</span>
         <p>The "Store Directory". It's not a framework itself, but a curated list of all the best tools and resources in the ecosystem.</p>
         <p><strong>Use this for:</strong> Finding even more specialized items for your framework.</p>
+    </div>
+</div>
+
+<h2>🔌 LLM Mixing Station (Connecting Your Brain)</h2>
+<p>The final step is to connect your choice of "Brain" (Large Language Model). Whether you prefer top-tier cloud models or 100% private local ones, the setup is just a configuration away.</p>
+<div class="grid">
+    <div class="card">
+        <h3>Imported Brands (Cloud APIs)</h3>
+        <p>The easiest way to get started with maximum intelligence.</p>
+        <span class="tag">OpenAI (GPT-4o)</span> <span class="tag">Anthropic (Claude 3.5)</span>
+        <span class="tag">Google (Gemini)</span> <span class="tag">DeepSeek</span>
+        <span class="tag">OpenRouter</span> <span class="tag">Groq (Ultra-Fast)</span>
+        <p><em>Requirement: API Key and Internet connection.</em></p>
+    </div>
+    <div class="card">
+        <h3>Local Brews (100% Private)</h3>
+        <p>Run your agent entirely offline with no subscription fees.</p>
+        <span class="tag">Ollama</span> <span class="tag">LM Studio</span>
+        <span class="tag">vLLM</span> <span class="tag">LocalAI</span>
+        <span class="tag">Hugging Face</span>
+        <p><em>Requirement: Minimum 8GB-16GB RAM for best results.</em></p>
+    </div>
+    <div class="card">
+        <h3>Custom & Proprietary</h3>
+        <p>Connect to your own internal servers or specialized providers.</p>
+        <ul>
+            <li><strong>OpenAI Compatible:</strong> Any API following the standard.</li>
+            <li><strong>LiteLLM Proxy:</strong> One interface for 100+ providers.</li>
+            <li><strong>vLLM / TGI:</strong> High-performance local serving.</li>
+        </ul>
+        <p><em>Requirement: Set <code>BASE_URL</code> and <code>MODEL_NAME</code>.</em></p>
     </div>
 </div>
 
@@ -363,6 +452,41 @@
 <div class="shoppable-item">
     <h4>5. "Tool-Based Autonomy" (from Agent Zero)</h4>
     <p>Equip your agent with "tools" like a web browser or a code executor. This allows the agent to actually <em>do</em> work, not just talk about it.</p>
+</div>
+
+<h2>📦 The Skill Pantry (Available Capabilities)</h2>
+<p>Once you install your base agent, you can "equip" it with these ready-made skills. Just drop them into your <code>/skills</code> folder and they are ready to use.</p>
+<div class="grid">
+    <div class="card">
+        <h3>💬 Communication</h3>
+        <p>Reach out across any channel:</p>
+        <span class="tag">WhatsApp</span> <span class="tag">Telegram</span> <span class="tag">Discord</span>
+        <span class="tag">Slack</span> <span class="tag">iMessage (BlueBubbles)</span> <span class="tag">Email (Himalaya)</span>
+    </div>
+    <div class="card">
+        <h3>📂 Productivity</h3>
+        <p>The ultimate personal assistant:</p>
+        <span class="tag">Notion</span> <span class="tag">Obsidian</span> <span class="tag">Trello</span>
+        <span class="tag">Apple Notes/Reminders</span> <span class="tag">Things 3</span> <span class="tag">1Password</span>
+    </div>
+    <div class="card">
+        <h3>💻 Development</h3>
+        <p>Tools for builders:</p>
+        <span class="tag">GitHub (Issues/PRs)</span> <span class="tag">Browser (Playwright)</span> <span class="tag">Python Executor</span>
+        <span class="tag">Terminal Access</span> <span class="tag">File System</span> <span class="tag">MCP Support</span>
+    </div>
+    <div class="card">
+        <h3>🎨 Media & AI</h3>
+        <p>Sensory and creative inputs:</p>
+        <span class="tag">Spotify</span> <span class="tag">Sonos</span> <span class="tag">Image Generation</span>
+        <span class="tag">Whisper (Voice)</span> <span class="tag">TTS (Speech)</span> <span class="tag">Video Frames</span>
+    </div>
+    <div class="card">
+        <h3>🏠 Home & Tools</h3>
+        <p>Real-world interaction:</p>
+        <span class="tag">Philips Hue</span> <span class="tag">Weather</span> <span class="tag">Food Ordering</span>
+        <span class="tag">Scheduler</span> <span class="tag">Health Monitoring</span>
+    </div>
 </div>
 
 <footer style="margin-top: 50px; text-align: center; color: #7f8c8d;">
