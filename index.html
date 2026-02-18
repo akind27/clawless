@@ -147,13 +147,15 @@
     <p>To get started on <strong>any OS</strong> (Win10, Intel Mac, Linux), follow these steps to keep everything local and private:</p>
     <ol>
         <li><strong>Clone this Hub:</strong> <code>git clone --recursive <this-repo-url></code></li>
+        <li><strong>Run the Installer Generator:</strong>
+            <p>Run <code>python3 make_installer.py</code>. This will let you choose your LLM, enter your API key, and automatically create the setup scripts for your specific system.</p>
+        </li>
         <li><strong>Install the Engine:</strong>
             <ul>
                 <li>Windows: Run <code>setup-win.ps1</code></li>
                 <li>Mac/Linux: Run <code>sh setup-unix.sh</code></li>
             </ul>
         </li>
-        <li><strong>Connect Brain:</strong> Open the dashboard and paste your local Ollama URL or Cloud API Key.</li>
         <li><strong>Add Skills:</strong> Everything is pre-loaded in the <code>/skills</code> folder!</li>
     </ol>
 </div>
